@@ -1695,7 +1695,7 @@ function ota_check() {
 	if (acc != '' && acc != 'https://gh-proxy.com/' && acc != 'https://gh-proxy.org/' &&
 	    (length(acc) > 200 || match(acc, /^https?:\/\/[A-Za-z0-9._~:\/\[\]-]+$/) == null))
 		acc = '';
-	let api = 'https://api.github.com/repos/lai-art/sy108-mainline/releases/latest';
+	let api = 'https://api.github.com/repos/liyiecho/sy108-mainline/releases/latest';
 	let rel = null;
 	let via = 'direct';
 	/* 顺序：用户选的加速站 → 直连。设备侧代理（mihomo 7890）已于 2026-12-11 移除。 */
@@ -1734,7 +1734,7 @@ function ota_check() {
 	let rsha = null;
 	if (lsha != null) {
 		let cf = '/tmp/.udx-ota-commit.json';
-		let cg = _ota_get('https://api.github.com/repos/lai-art/sy108-mainline/commits/' + rtag, cf, 10);
+		let cg = _ota_get('https://api.github.com/repos/liyiecho/sy108-mainline/commits/' + rtag, cf, 10);
 		let cm = cg.j;
 		if (type(cm) == 'object' && cm?.sha != null) {
 			rsha = cm.sha;

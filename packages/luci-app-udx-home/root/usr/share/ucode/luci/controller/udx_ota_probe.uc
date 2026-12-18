@@ -12,7 +12,7 @@
  */
 import { readfile, writefile } from 'fs';
 
-const API = 'https://api.github.com/repos/lai-art/sy108-mainline/releases/latest';
+const API = 'https://api.github.com/repos/liyiecho/sy108-mainline/releases/latest';
 
 /* 2026-12-02 从设备实测（下载方是设备，所以必须在设备上测），每站跑 3 次：
  *   直连            200  0.38 / 0.47 / 0.71s  ← 目前最快
