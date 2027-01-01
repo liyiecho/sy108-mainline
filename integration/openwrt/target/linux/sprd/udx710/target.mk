@@ -2,7 +2,7 @@
 ARCH:=aarch64
 SUBTARGET:=udx710
 BOARDNAME:=UDX710 boards
-CPU_TYPE:=cortex-a55
+CPU_TYPE:=cortex-a53
 # Cortex-A55 完整兼容 ARMv8-A；沿用官方 aarch64_generic 包架构，使设备上的
 # APK/LuCI 软件包管理器可以直接使用 downloads.openwrt.org 的 25.12.7 feed。
 ARCH_PACKAGES:=aarch64_generic
